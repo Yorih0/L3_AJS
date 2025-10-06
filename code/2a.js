@@ -1,0 +1,17 @@
+try
+{
+  //i
+fetch('https://jsonplaceholder.typicode.com/posts')
+  .then(response => response.json())
+  .then(json => json.map(item =>item.title))
+  .then(map => console.log(map.sort((item1 , item2) => item1.length - item2.length)))
+//ii
+fetch('https://jsonplaceholder.typicode.com/comments')
+  .then(response => response.json())
+  .then(json => json.map(item =>item.name))
+  .then(map => console.log(map.sort()))
+}
+catch
+{
+  console.log("Блин-блинский" + error)
+}
