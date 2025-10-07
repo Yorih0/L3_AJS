@@ -6,7 +6,7 @@ async function fetch_posts()
         let response = await fetch('https://jsonplaceholder.typicode.com/posts')
         let json = await response.json();
         let map = json.map(item=>item.title)
-        map = map.sort((item1,item2)=>item1.length - item2.length)
+        map = map.sort((item1,item2)=>item2.length - item1.length)
         console.log(map)
     }
     catch(error)
