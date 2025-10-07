@@ -11,7 +11,7 @@ fetch('https://jsonplaceholder.typicode.com/comments')
   .then(json => json.map(item =>item.name))
   .then(map => console.log(map.sort()))
 }
-catch
+catch(error)
 {
   console.log("Блин-блинский" + error)
 }

@@ -18,7 +18,7 @@ try
     .then(json => json.filter(item => item.completed == false))
     .then(map => console.log(map));
 }
-catch
+catch(error)
 {
   console.log("Блин-блинский" + error)
 }
